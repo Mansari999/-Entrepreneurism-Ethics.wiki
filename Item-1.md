@@ -7,5 +7,6 @@ The company identifies competitors and business management firms as part of its 
 Start Up Bros Inc distinguishes itself by focusing on low-income businesses, providing crucial support and knowledge to uplift both the client's and the company's goals. This client-centric approach sets it apart in an industry often saturated with more traditional models.  Start Up Bros Inc's vision, opportunities, and strategic approach underscore its commitment to fostering entrepreneurial success. By aligning its goals with client satisfaction, strategic partnerships, and differentiation through a focus on underserved businesses, the company positions itself as a dynamic force in the ever-expanding entrepreneurial landscape.
 
 
-
+This was all possible by our founders Jesus Ayon, Mustafa Ansari, Thomas Huang
+ 
 
