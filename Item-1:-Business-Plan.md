@@ -17,6 +17,6 @@ Jesus Ayon: Jesus Ayon is a Junior student at California State University East B
 
 Mustafa Ansari: Mustafa Ansari is a student at California State University East Bay, working towards his B.S. in Computer Science. Some of his strengths are working as a team, communicating, and being able to take on the leadership role if needed.
 
-![IMG_0539](https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/107191825/940eca12-dcf3-4d6e-b93e-4b2fd8c5dd69)
+![image](https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/107191825/31751644-92dc-4636-95db-bb781e0bfb33)
 
 Thomas Huang is a senior at California State University East Bay who transferred from Chabot Community College and is working towards his B.S. in Computer Science. Thomas’ strengths include coding in C++. He is a flexible team player who is capable of working in both individual and collaborative environments.
