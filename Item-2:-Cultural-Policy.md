@@ -6,7 +6,7 @@ At Start Up Bros Inc, we are dedicated to empowering individuals and communities
 Inclusivity is a core value that shapes our interactions and partnerships. We aim to be viewed as an organization that embraces diversity, actively creating opportunities for everyone, regardless of socio-economic backgrounds, within the entrepreneurial ecosystem.
 
 **Innovation**:
-Recognized as pioneers in leveraging technology, innovation is fundamental to our identity. We constantly seek creative solutions, harness the power of social media, and stay at the forefront of technological advancements to propel our clients and companies toward sustained success.
+Recognized as pioneers in leveraging technology, innovation is fundamental to our identity. We constantly seek creative solutions, utilizing the advantages of social media, and stay at the forefront of technological advancements to propel our clients and companies toward sustained success.
 
 **Integrity**:
 Integrity is non-negotiable for us. Start Up Bros Inc is dedicated to upholding the highest ethical standards in all interactions. Transparency, honesty, and accountability are integral aspects of our business conduct, fostering trust with clients, partners, and the communities we serve.
