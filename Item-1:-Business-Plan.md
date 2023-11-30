@@ -12,3 +12,7 @@ This was all possible by our founders Jesus Ayon, Mustafa Ansari, Thomas Huang
 ![meee](https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/144264469/b6668d35-3cfe-4d78-9a1f-dee5861d31e4)
 
 Jesus Ayon: Jesus Ayon is a Junior student at California State University East Bay transferred from Mission College, working towards his B.S Computer Science.  Experience with Python coding, a member able to take the lead on projects when needed. 
+
+<img width="875" alt="Screenshot 2023-11-30 at 11 34 30 AM" src="https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/111835598/f80d8e36-9a60-4073-a602-f589eb95ddef">
+
+Mustafa Ansari: Mustafa Ansari is a student at California State University East Bay, working towards his B.S. in Computer Science. Some of his strengths are working as a team, communicating, and being able to take on the leadership role if needed.
