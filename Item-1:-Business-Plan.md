@@ -9,4 +9,6 @@ Start Up Bros Inc distinguishes itself by focusing on low-income businesses, pro
 
 This was all possible by our founders Jesus Ayon, Mustafa Ansari, Thomas Huang
  
+![meee](https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/144264469/b6668d35-3cfe-4d78-9a1f-dee5861d31e4)
 
+Jesus Ayon: Jesus Ayon is a Junior student at California State University East Bay transferred from Mission College, working towards his B.S Computer Science.  Experience with Python coding, a member able to take the lead on projects when needed. 
