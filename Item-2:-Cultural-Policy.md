@@ -1,6 +1,7 @@
-
 **Empowerment**:
-At Start Up Bros Inc, we are dedicated to empowering individuals and communities, especially those facing economic challenges. We aspire to be recognized as a medium for positive change, providing the tools and support needed for aspiring entrepreneurs to turn their visions into successful ventures.
+At Start Up Bros Inc
+***
+, we are dedicated to empowering individuals and communities, especially those facing economic challenges. We aspire to be recognized as a medium for positive change, providing the tools and support needed for aspiring entrepreneurs to turn their visions into successful ventures.
 
 **Inclusivity**:
 Inclusivity is a core value that shapes our interactions and partnerships. We aim to be viewed as an organization that embraces diversity, actively creating opportunities for everyone, regardless of socio-economic backgrounds, within the entrepreneurial ecosystem.
