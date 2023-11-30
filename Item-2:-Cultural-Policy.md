@@ -1,4 +1,5 @@
 **Core Values**:
+
 Empowerment:
 At Start Up Bros Inc, we are dedicated to empowering individuals and communities, especially those facing economic challenges. We aspire to be recognized as a medium for positive change, providing the tools and support needed for aspiring entrepreneurs to turn their visions into successful ventures.
 
