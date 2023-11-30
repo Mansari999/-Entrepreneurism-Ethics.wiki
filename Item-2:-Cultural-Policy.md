@@ -23,9 +23,9 @@ In contrast, the company's fears center around missed opportunities for positive
 
 
 **Summary of company culture**:
-Innovative
-Inclusive
-Empowering
-Collaborative 
-Adaptive
-Client-centric
+* Innovative
+* Inclusive
+* Empowering
+* Collaborative 
+* Adaptive
+* Client-centric
