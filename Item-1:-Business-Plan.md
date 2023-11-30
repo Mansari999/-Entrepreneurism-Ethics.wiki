@@ -16,3 +16,5 @@ Jesus Ayon: Jesus Ayon is a Junior student at California State University East B
 <img width="875" alt="Screenshot 2023-11-30 at 11 34 30 AM" src="https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/111835598/f80d8e36-9a60-4073-a602-f589eb95ddef">
 
 Mustafa Ansari: Mustafa Ansari is a student at California State University East Bay, working towards his B.S. in Computer Science. Some of his strengths are working as a team, communicating, and being able to take on the leadership role if needed.
+
+![IMG_0539](https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/107191825/940eca12-dcf3-4d6e-b93e-4b2fd8c5dd69)
