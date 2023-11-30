@@ -3,4 +3,4 @@ To restate our strategy and businesses experiences, the company looks at other b
 we created an example business experience that will encounter whenever a business inquiry happens between our business and another.
 
 
-![](https://photos.google.com/photo/AF1QipN1RfLGyFi7R2CI7yk2R3sLWM_jx0Qu5z4sriJ8)
+![business 2](https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/144264469/9265e1cf-e798-4975-b570-e29a22736f93)
