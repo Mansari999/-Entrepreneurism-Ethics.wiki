@@ -20,3 +20,8 @@ Mustafa Ansari: Mustafa Ansari is a student at California State University East 
 ![image](https://github.com/Mansari999/-Entrepreneurism-Ethics/assets/107191825/31751644-92dc-4636-95db-bb781e0bfb33)
 
 Thomas Huang is a senior at California State University East Bay who transferred from Chabot Community College and is working towards his B.S. in Computer Science. Thomas’ strengths include coding in C++. He is a flexible team player who is capable of working in both individual and collaborative environments.
+
+
+
+Slogan:
+“Vision to Reality, We Make it Happen”
