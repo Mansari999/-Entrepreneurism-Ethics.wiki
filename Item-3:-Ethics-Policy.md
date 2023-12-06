@@ -2,7 +2,7 @@
 
 **Accounting the many forms of labor that will come with creating and maintaining the app, websites, etc.:** We know that we have to be able to keep track of how the apps are running and the websites, making sure that there aren't any crashes or bugs. Also with helping our customers with their apps and websites in the beginning to get them started. 
  
-**Being accountable to people:** We will gadly be able to take feedback from people whether it's good or bad. We will give our customers a lot of opportunities to give feedback towards the company. 
+**Being accountable to people:** We will gladly be able to take feedback from people whether it's good or bad. We will give our customers a lot of opportunities to give feedback towards the company. 
 
 **Building connections with other companies:** Being able to build relationships with other companies whether it’s companies that are already on their feet and doing good or companies that are just starting, they will be able to help us and get our name out there. Also they are able to give us feedback on what we are doing wrong and what we are doing right. 
 
